@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-primary: #FAF9F5;
+    --bg-card: #F4F2EB;
+    --bg-sand: #E8E4D9;
+    --text-primary: #1C1A17;
+    --text-secondary: #686052;
+    --text-muted: #A39C8C;
+    --border-light: #ECE8DD;
+    --border-sand: #E1DCD0;
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  /* Custom Scrollbar for Luxury SaaS Feel */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #FAF9F5;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #D5CFC0;
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #B0A795;
+  }
+}
+
+/* Subtle noise texture overlay */
+.bg-noise {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.02'/%3E%3C/svg%3E");
+}
+
+/* Glass Sand Effect */
+.glass-sand {
+  background: rgba(244, 242, 235, 0.75);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(225, 220, 208, 0.6);
+}
+
+.glass-sand-elevated {
+  background: rgba(253, 251, 247, 0.85);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(225, 220, 208, 0.8);
+  box-shadow: 0 10px 30px -5px rgba(28, 26, 23, 0.04);
+}
+
+/* Custom Serif Heading Styling */
+.font-editorial {
+  font-family: 'Instrument Serif', Georgia, serif;
+}
